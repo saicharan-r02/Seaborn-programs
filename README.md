@@ -8,18 +8,15 @@
 A publication-grade statistical data visualization and storytelling suite built with **Seaborn** and **Matplotlib**. It explores global technology workforce dynamics, compensation distributions, remote work pay equity, experience trajectories, skill premiums, and employee satisfaction using advanced statistical plotting techniques.
 
 ---
-
 ## 📌 Project Highlights
 
 - **Comprehensive Seaborn Spectrum**: Showcases KDE probability densities, Boxen plots, split-violin categorical plots, regression trendlines with 95% bootstrap confidence intervals, hierarchical clustermaps, Pearson correlation heatmaps, FacetGrids, and JointGrids.
 - **Publication-Ready Figures**: All charts rendered at 300 DPI with custom palettes (`mako`, `viridis`, `crest`), curated typography, and statistical annotations.
 - **Interactive Visual Storyboard**: An aesthetic, self-contained HTML storytelling dashboard presenting full visual galleries and economic conclusions.
 - **Archived Practice Library**: Historical daily exercises and exploratory scripts preserved in [`practice_exercises/`](practice_exercises/).
-
 ---
 
 ## 🏗️ System Architecture
-
 ```
 Seaborn/
 ├── practice_exercises/          <- Historical daily Seaborn exercises & scripts
@@ -45,7 +42,6 @@ Seaborn/
 ├── generate_all_visuals.py      <- Main one-click visual generator
 └── README.md
 ```
-
 ---
 
 ## 🚀 Quick Start
@@ -57,7 +53,6 @@ python generate_all_visuals.py
 
 ### 2. View the Visual Storyboard
 Open `figures/visual_storyboard.html` in your web browser.
-
 ---
 
 ## 🎨 Visualization Catalog
